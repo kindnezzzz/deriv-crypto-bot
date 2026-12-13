@@ -1,0 +1,9 @@
+{
+  "name": "deriv-crypto-bot",
+  "version": "1.0.0",
+  "description": "15m Donchian breakout bot for BTC/ETH multipliers on Deriv demo",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.0", "ws": "^8.17.0" }
+}
